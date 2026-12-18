@@ -49,33 +49,47 @@ I am passionate about developing expertise in cloud infrastructure, automation, 
 - **Python Certification** – Besant Technologies
 
 ---
-
 ## 🛠️ Technologies & Tools
 
 ### 📊 Business Intelligence & Data Analytics
 
-\<p align="left">   \<img src="[https://img.shields.io/badge/Power%20BI-F1C912?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F1C912?style=for-the-badge\&logo=powerbi\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/DAX-Analytics-blue?style=for-the-badge](https://img.shields.io/badge/DAX-Analytics-blue?style=for-the-badge)" />   \<img src="[https://skillicons.dev/icons?i=mysql,python](https://skillicons.dev/icons?i=mysql,python)" /> \</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Power%20BI-F1C912?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/DAX-Analytics-blue?style=for-the-badge" alt="DAX" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+</p>
 
 ### ☁️ Cloud Platforms
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=aws,azure](https://skillicons.dev/icons?i=aws,azure)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,azure" alt="AWS and Azure" />
+</p>
 
 ### ⚙️ DevOps & CI/CD
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=docker,kubernetes,jenkins,terraform,git,github,ansible](https://skillicons.dev/icons?i=docker,kubernetes,jenkins,terraform,git,github,ansible)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,terraform,git,github,ansible" alt="DevOps Tools" />
+</p>
 
 ### 🐍 Programming & Scripting
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,bash](https://skillicons.dev/icons?i=python,bash)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,bash" alt="Python and Bash" />
+</p>
 
 ### 🖥️ Operating Systems & Tools
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=linux,vscode,mysql](https://skillicons.dev/icons?i=linux,vscode,mysql)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,vscode,mysql" alt="Linux, VS Code and MySQL" />
+</p>
 
 ### 🌐 Networking
 
+<p align="left">
+  <img src="https://img.shields.io/badge/FTTP-Fibre%20Networking-0078D4?style=for-the-badge" alt="FTTP" />
+  <img src="https://img.shields.io/badge/PON-Network%20Design-008577?style=for-the-badge" alt="PON" />
+</p>
 ---
 
 ## 🚀 My Projects
@@ -130,20 +144,18 @@ Explore my repositories:
 
 ## 🤝 Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/akshaya-anandan](https://github.com/akshaya-anandan)">   \<img src="[https://img.shields.io/badge/GitHub-Akshaya%20Anandan-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Akshaya%20Anandan-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" /> \</a>
+<a href="https://github.com/akshaya-anandan">
+  <img src="https://img.shields.io/badge/GitHub-Akshaya%20Anandan-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
 
-\</div>
+</div>
 
 ---
-
-\<div align="center">
 
 ### 💻 Analyze • Visualize • Build • Automate • Deploy
 
 **Combining Business Intelligence, Network Engineering, Cloud & DevOps to build practical technology solutions!**
 
 ⭐ Follow [Akshaya Anandan](https://github.com/akshaya-anandan) for upcoming projects.
-
-\</div>
